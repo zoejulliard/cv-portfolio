@@ -578,7 +578,7 @@
 
                             <div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 12px 16px; border-radius: 8px;">
 
-                                <div style="font-size: 20px; font-weight: 700; color: #1D4ED8;">0.31 Mean Dice</div>
+                                <div style="font-size: 20px; font-weight: 700; color: #1D4ED8;">0.62 Mean Dice</div>
 
                                 <div style="font-size: 11px; color: #1E40AF; font-weight: 600; text-transform: uppercase;" id="p1-kpi2-lbl">Score multi-classe</div>
 
@@ -653,7 +653,7 @@
 
                             <b>Discussion & Interprétation des Résultats :</b><br>
 
-                            Le passage de 20 à 120 images d'entraînement a fait passer le <b>Mean IoU de 22.7% à 51.0%</b>, avec des classes rares (Urban, Water) passant d'un IoU de <b>0.00 à respectivement 0.61 et 0.67</b> - la preuve que le facteur limitant initial était le volume de données, pas l'architecture du modèle. Fait notable : la <b>Pixel Accuracy a légèrement baissé</b> (80.4% → 77.2%) alors que la qualité réelle de segmentation progressait fortement, car le modèle a cessé de "parier" par défaut sur la classe majoritaire (Agriculture). Seule <b>Rangeland</b> reste difficile (IoU 0.25, confondue à 49% avec Agriculture) : une confusion sémantique et visuelle intrinsèque entre les deux classes, non résolue par le seul volume de données.
+                            Le passage de 20 à 120 images d'entraînement a fait passer le <b>Mean IoU de 22.7% à 51.0%</b>, avec des classes rares (Urban, Water) passant d'un IoU de <b>0.00 à respectivement 0.61 et 0.67</b> - la cause la plus probable étant que le volume de données était le facteur limitant initial, pas l'architecture du modèle. Fait notable : la <b>Pixel Accuracy a légèrement baissé</b> (80.4% → 77.2%) alors que la qualité réelle de segmentation progressait fortement, car le modèle a cessé de "parier" par défaut sur la classe majoritaire (Agriculture). Seule <b>Rangeland</b> reste difficile (IoU 0.25, confondue à 49% avec Agriculture) : une confusion sémantique et visuelle intrinsèque entre les deux classes, non résolue par le seul volume de données.
 
                         </div>
 
