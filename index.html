@@ -337,7 +337,7 @@
             <div class="header-left">
                 <h1>Zoé Julliard--Bonnouvriée</h1>
                 <p id="header-subtitle">Master 2 Data Science (Voie Internationale) • TSE</p>
-                <div class="badge-alt" id="header-badge">Recherche Stage de Fin d'Études Data Science & Intelligence Artificielle (Avril 2027)</div>
+                <div class="badge-alt" id="header-badge">Recherche CDI / V.I.E. Data Science & Intelligence Artificielle (Décembre 2027)</div>
             </div>
         </div>
 
@@ -374,7 +374,7 @@
 
         <!-- 1. ONGLET : ACCUEIL & SYNTHÈSE -->
         <div id="tab-accueil" class="tab-content active">
-            <div class="grid-3" style="margin-bottom: 25px;">
+            <div class="grid-3" style="margin-bottom: 25px; grid-template-columns: repeat(4, 1fr);">
                 <div class="kpi-box">
                     <div class="kpi-val" id="kpi1-val">TSE</div>
                     <div class="kpi-lbl" id="kpi1-lbl">Double Licence Éco-Maths & M1 Data Science Validé</div>
@@ -382,6 +382,10 @@
                 <div class="kpi-box" style="border-left-color: var(--accent-blue);">
                     <div class="kpi-val" style="color: var(--accent-blue);" id="kpi2-val">IA Agentique & LLM</div>
                     <div class="kpi-lbl" id="kpi2-lbl">Stage AVISIA • MCP & Dataiku</div>
+                </div>
+                <div class="kpi-box" style="border-left-color: var(--accent-blue);">
+                    <div class="kpi-val" style="color: var(--accent-blue);" id="kpi4-val">Deep Learning & GenIA</div>
+                    <div class="kpi-lbl" id="kpi4-lbl">Stage Airbus Defence and Space • Imagerie Satellite</div>
                 </div>
                 <div class="kpi-box">
                     <div class="kpi-val" id="kpi3-val">Python / R</div>
@@ -392,7 +396,7 @@
             <div class="card">
                 <h3 id="about-title">À propos & Objectif Professionnel</h3>
                 <p style="font-size: 14px; color: var(--text-muted); line-height: 1.7;" id="about-text">
-                    Je recherche un <b>stage de fin d'études en Data Science & Intelligence Artificielle (6 mois) à partir d'avril 2027</b>. Fortement ancrée dans une double culture <b>mathématique et data science</b>, je conçois des solutions algorithmiques performantes appliquées aux systèmes complexes. Particulièrement attirée par l'ingénierie des données et la modélisation avancée (<b>IA Agentique, Computer Vision, Séries Temporelles, LLM</b>), je souhaite mettre ces compétences au service de projets d'innovation.
+                    Je recherche un <b>CDI ou V.I.E. en Data Science & Intelligence Artificielle à partir de décembre 2027</b>. Fortement ancrée dans une double culture <b>mathématique et data science</b> et forte d'expériences chez <b>AVISIA</b> et <b>Airbus Defence and Space</b>, je conçois des solutions algorithmiques performantes appliquées aux systèmes complexes. Particulièrement attirée par l'ingénierie des données et la modélisation avancée (<b>IA Agentique, Computer Vision, Séries Temporelles, LLM</b>), je souhaite mettre ces compétences au service de projets d'innovation.
                 </p>
             </div>
         </div>
@@ -874,20 +878,24 @@
                 <!-- SIDEBAR DE SÉLECTION DES EXPÉRIENCES -->
                 <div class="experiences-sidebar">
                     <h4 id="exp-side-title">Sélectionner une Expérience</h4>
-                    <button class="side-btn active" onclick="switchExperience('exp-avisia', this)">
-                        <span id="side-e1-title">1. Stage Data & IA (AVISIA)</span>
+                    <button class="side-btn active" onclick="switchExperience('exp-airbus', this)">
+                        <span id="side-e5-title">1. Stage Deep Learning & GenIA (Airbus)</span>
+                        <div style="font-size: 10px; color: var(--text-muted); font-weight: normal;" id="side-e5-sub">Computer Vision / Imagerie Satellite • Avril 2027</div>
+                    </button>
+                    <button class="side-btn" onclick="switchExperience('exp-avisia', this)">
+                        <span id="side-e1-title">2. Stage Data & IA (AVISIA)</span>
                         <div style="font-size: 10px; color: var(--text-muted); font-weight: normal;">IA Agentique / MCP / Dataiku</div>
                     </button>
                     <button class="side-btn" onclick="switchExperience('exp-asso', this)">
-                        <span id="side-e2-title">2. Trésorière (Junior-Entreprise)</span>
+                        <span id="side-e2-title">3. Trésorière (Junior-Entreprise)</span>
                         <div style="font-size: 10px; color: var(--text-muted); font-weight: normal;" id="side-e2-sub">Gestion Financière & Budgétaire</div>
                     </button>
                     <button class="side-btn" onclick="switchExperience('exp-liebherr', this)">
-                        <span id="side-e3-title">3. Agent Logistique (Liebherr)</span>
+                        <span id="side-e3-title">4. Agent Logistique (Liebherr)</span>
                         <div style="font-size: 10px; color: var(--text-muted); font-weight: normal;" id="side-e3-sub">Aéronautique / Logistique</div>
                     </button>
                     <button class="side-btn" onclick="switchExperience('exp-rectorat', this)">
-                        <span id="side-e4-title">4. Surveillante (Rectorat)</span>
+                        <span id="side-e4-title">5. Surveillante (Rectorat)</span>
                         <div style="font-size: 10px; color: var(--text-muted); font-weight: normal;" id="side-e4-sub">Organisation CRPE</div>
                     </button>
                 </div>
@@ -895,8 +903,54 @@
                 <!-- CONTENU DES DÉTAILS DE CHAQUE EXPÉRIENCE -->
                 <div>
                     
+                    <!-- EXPÉRIENCE 0 : STAGE AIRBUS DEFENCE AND SPACE (À VENIR) -->
+                    <div id="exp-airbus" class="exp-detail-card card active" style="border-top: 4px solid var(--accent-cyan);">
+                        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px;">
+                            <div>
+                                <h3 style="font-size: 19px;" id="e5-main-title">Stage Data Scientist - Deep Learning & IA Générative - Airbus Defence and Space (R&D Innovation, Toulouse)</h3>
+                                <span class="tag tag-blue">Python</span>
+                                <span class="tag tag-blue">PyTorch</span>
+                                <span class="tag tag-blue">Computer Vision</span>
+                                <span class="tag tag-blue" id="e5-tag-genai">IA Générative</span>
+                                <span class="tag tag-blue" id="e5-tag-seg">Segmentation Sémantique</span>
+                                <span class="tag tag-blue" id="e5-tag-sat">Imagerie Satellite (OneAtlas)</span>
+                            </div>
+                            <span style="font-size: 12px; font-weight: 600; color: var(--tse-blue); background: var(--accent-soft); padding: 5px 12px; border-radius: 20px;" id="e5-date-tag">À venir • Avril 2027 (6 mois)</span>
+                        </div>
+
+                        <p style="font-size: 13.5px; color: var(--text-dark); margin-top: 12px; line-height: 1.7;" id="e5-obj-text">
+                            <b>Mission & Enjeux :</b> Stage de fin d'études qui <b>débutera en avril 2027</b> au sein du département R&D Innovation d'Airbus Defence and Space. Le stage porte sur le développement d'algorithmes de <b>Deep Learning et d'IA Générative</b> appliqués au traitement d'images satellitaires (base <b>OneAtlas</b>) pour la <b>cartographie automatisée de l'occupation des sols</b>.
+                        </p>
+
+                        <div class="tech-subtitle" id="e5-tech-subtitle">Missions Prévues</div>
+
+                        <div class="grid-2" style="margin-bottom: 15px;">
+                            <div class="tech-feature-card" id="e5-card1">
+                                <b>Création & Qualification de Datasets</b>
+                                Participation à la création et à la qualification de datasets d'entraînement à partir d'imagerie satellitaire.
+                            </div>
+                            <div class="tech-feature-card" id="e5-card2">
+                                <b>Entraînement & Optimisation de Modèles</b>
+                                Entraînement et optimisation de modèles de segmentation et de Computer Vision sous PyTorch.
+                            </div>
+                            <div class="tech-feature-card" id="e5-card3">
+                                <b>Évaluation & Validation des Performances</b>
+                                Mise en place de méthodologies rigoureuses d'évaluation : métriques, matrices de confusion et analyse des cas aux limites.
+                            </div>
+                            <div class="tech-feature-card" id="e5-card4">
+                                <b>Collaboration en Contexte de Pré-Production</b>
+                                Travail avec les équipes techniques et les photo-interprètes pour affiner les modèles en contexte de pré-production.
+                            </div>
+                        </div>
+
+                        <div class="analysis-block" id="e5-analysis-block">
+                            <b>Continuité avec mon parcours :</b><br>
+                            Ce stage prolonge directement mon projet de segmentation sémantique d'images satellites (DeepGlobe, U-Net / ResNet34), en passant d'un cadre académique à un environnement industriel de R&D.
+                        </div>
+                    </div>
+
                     <!-- EXPÉRIENCE 1 : STAGE AVISIA (FOCUS IA AGENTIQUE & MCP) -->
-                    <div id="exp-avisia" class="exp-detail-card card active" style="border-top: 4px solid var(--tse-blue);">
+                    <div id="exp-avisia" class="exp-detail-card card" style="border-top: 4px solid var(--tse-blue);">
                         <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px;">
                             <div>
                                 <h3 style="font-size: 19px;" id="e1-main-title">Stage Data Scientist & IA Agentique - AVISIA (Cabinet Conseil Data & IA, Paris)</h3>
@@ -1097,7 +1151,7 @@
             fr: {
                 langBtn: "English Version",
                 headerSubtitle: "Master 2 Data Science (Voie Internationale) • TSE",
-                headerBadge: "Recherche Stage de Fin d'Études Data Science & Intelligence Artificielle (Avril 2027)",
+                headerBadge: "Recherche CDI / V.I.E. Data Science & Intelligence Artificielle (Décembre 2027)",
                 cvDownloadBtn: "Télécharger CV (PDF)",
                 cvFile: "CV_Zoe_Julliard_Bonnouvriee_FR.pdf",
                 tabs: {
@@ -1112,10 +1166,12 @@
                     k1_lbl: "Double Licence Éco-Maths & M1 Data Science Validé",
                     k2_val: "IA Agentique & LLM",
                     k2_lbl: "Stage AVISIA • MCP & Dataiku",
-                    k3_lbl: "Computer Vision & Deep Learning"
+                    k3_lbl: "Computer Vision & Deep Learning",
+                    k4_val: "Deep Learning & GenIA",
+                    k4_lbl: "Stage Airbus Defence and Space • Imagerie Satellite"
                 },
                 aboutTitle: "À propos & Objectif Professionnel",
-                aboutText: "Je recherche un <b>stage de fin d'études en Data Science & Intelligence Artificielle (6 mois) à partir d'avril 2027</b>. Fortement ancrée dans une double culture <b>mathématique et data science</b>, je conçois des solutions algorithmiques performantes appliquées aux systèmes complexes. Particulièrement attirée par l'ingénierie des données et la modélisation avancée (<b>IA Agentique, Computer Vision, Séries Temporelles, LLM</b>), je souhaite mettre ces compétences au service de projets d'innovation.",
+                aboutText: "Je recherche un <b>CDI ou V.I.E. en Data Science & Intelligence Artificielle à partir de décembre 2027</b>. Fortement ancrée dans une double culture <b>mathématique et data science</b> et forte d'expériences chez <b>AVISIA</b> et <b>Airbus Defence and Space</b>, je conçois des solutions algorithmiques performantes appliquées aux systèmes complexes. Particulièrement attirée par l'ingénierie des données et la modélisation avancée (<b>IA Agentique, Computer Vision, Séries Temporelles, LLM</b>), je souhaite mettre ces compétences au service de projets d'innovation.",
                 eduTitle: "Formations & Diplômes",
                 edu: {
                     e1_degree: "Master 2 Data Science - International Track",
@@ -1217,13 +1273,27 @@
                 },
                 expSideTitle: "Sélectionner une Expérience",
                 sideExpTitles: {
-                    e1: "1. Stage Data & IA (AVISIA)",
-                    e2: "2. Trésorière (Junior-Entreprise)",
+                    e1: "2. Stage Data & IA (AVISIA)",
+                    e2: "3. Trésorière (Junior-Entreprise)",
                     e2_sub: "Gestion Financière & Budgétaire",
-                    e3: "3. Agent Logistique (Liebherr)",
+                    e3: "4. Agent Logistique (Liebherr)",
                     e3_sub: "Aéronautique / Logistique",
-                    e4: "4. Surveillante (Rectorat)",
-                    e4_sub: "Organisation CRPE"
+                    e4: "5. Surveillante (Rectorat)",
+                    e4_sub: "Organisation CRPE",
+                    e5: "1. Stage Deep Learning & GenIA (Airbus)",
+                    e5_sub: "Computer Vision / Imagerie Satellite • Avril 2027"
+                },
+                e5: {
+                    title: "Stage Data Scientist - Deep Learning & IA Générative - Airbus Defence and Space (R&D Innovation, Toulouse)",
+                    dateTag: "À venir • Avril 2027 (6 mois)",
+                    tags: ["IA Générative", "Segmentation Sémantique", "Imagerie Satellite (OneAtlas)"],
+                    objText: "<b>Mission & Enjeux :</b> Stage de fin d'études qui <b>débutera en avril 2027</b> au sein du département R&D Innovation d'Airbus Defence and Space. Le stage porte sur le développement d'algorithmes de <b>Deep Learning et d'IA Générative</b> appliqués au traitement d'images satellitaires (base <b>OneAtlas</b>) pour la <b>cartographie automatisée de l'occupation des sols</b>.",
+                    techSub: "Missions Prévues",
+                    c1: "<b>Création & Qualification de Datasets</b>Participation à la création et à la qualification de datasets d'entraînement à partir d'imagerie satellitaire.",
+                    c2: "<b>Entraînement & Optimisation de Modèles</b>Entraînement et optimisation de modèles de segmentation et de Computer Vision sous PyTorch.",
+                    c3: "<b>Évaluation & Validation des Performances</b>Mise en place de méthodologies rigoureuses d'évaluation : métriques, matrices de confusion et analyse des cas aux limites.",
+                    c4: "<b>Collaboration en Contexte de Pré-Production</b>Travail avec les équipes techniques et les photo-interprètes pour affiner les modèles en contexte de pré-production.",
+                    analysis: "<b>Continuité avec mon parcours :</b><br>Ce stage prolonge directement mon projet de segmentation sémantique d'images satellites (DeepGlobe, U-Net / ResNet34), en passant d'un cadre académique à un environnement industriel de R&D."
                 },
                 e1: {
                     title: "Stage Data Scientist & IA Agentique - AVISIA (Cabinet Conseil Data & IA, Paris)",
@@ -1295,7 +1365,7 @@
             en: {
                 langBtn: "Version Française",
                 headerSubtitle: "Master 2 Student in Data Science (International Track) • TSE",
-                headerBadge: "Seeking a 6-month end-of-studies internship in Data Science & Artificial Intelligence (starting April 2027)",
+                headerBadge: "Seeking a Full-Time Position / V.I.E. in Data Science & Artificial Intelligence (starting December 2027)",
                 cvDownloadBtn: "Download Resume (PDF)",
                 cvFile: "CV_Zoe_Julliard_Bonnouvriee_EN.pdf",
                 tabs: {
@@ -1310,10 +1380,12 @@
                     k1_lbl: "Dual Bachelor Econ-Math & M1 Data Science Completed",
                     k2_val: "Agentic AI & LLMs",
                     k2_lbl: "AVISIA Internship • MCP & Dataiku",
-                    k3_lbl: "Computer Vision & Deep Learning"
+                    k3_lbl: "Computer Vision & Deep Learning",
+                    k4_val: "Deep Learning & GenAI",
+                    k4_lbl: "Airbus Defence and Space Internship • Satellite Imagery"
                 },
                 aboutTitle: "About Me & Professional Goal",
-                aboutText: "I am seeking a <b>6-month end-of-studies internship in Data Science & Artificial Intelligence starting in April 2027</b>. Strongly grounded in a dual background in <b>mathematics and data science</b>, I design high-performance algorithmic solutions applied to complex systems. Particularly drawn to data engineering and advanced modeling (<b>Agentic AI, Computer Vision, Time Series, LLMs</b>), I aim to leverage these skills for innovative projects.",
+                aboutText: "I am seeking a <b>full-time position or V.I.E. in Data Science & Artificial Intelligence starting in December 2027</b>. Strongly grounded in a dual background in <b>mathematics and data science</b> and building on experience at <b>AVISIA</b> and <b>Airbus Defence and Space</b>, I design high-performance algorithmic solutions applied to complex systems. Particularly drawn to data engineering and advanced modeling (<b>Agentic AI, Computer Vision, Time Series, LLMs</b>), I aim to leverage these skills for innovative projects.",
                 eduTitle: "Education & Degrees",
                 edu: {
                     e1_degree: "Master 2 Data Science - International Track",
@@ -1415,13 +1487,27 @@
                 },
                 expSideTitle: "Select Experience",
                 sideExpTitles: {
-                    e1: "1. Data & AI Intern (AVISIA)",
-                    e2: "2. Head of Treasury (Junior-Enterprise)",
+                    e1: "2. Data & AI Intern (AVISIA)",
+                    e2: "3. Head of Treasury (Junior-Enterprise)",
                     e2_sub: "Financial & Budget Management",
-                    e3: "3. Logistics Agent (Liebherr)",
+                    e3: "4. Logistics Agent (Liebherr)",
                     e3_sub: "Aerospace / Logistics",
-                    e4: "4. Exam Supervisor (Rectorat)",
-                    e4_sub: "CRPE Exam Organization"
+                    e4: "5. Exam Supervisor (Rectorat)",
+                    e4_sub: "CRPE Exam Organization",
+                    e5: "1. Deep Learning & GenAI Intern (Airbus)",
+                    e5_sub: "Computer Vision / Satellite Imagery • April 2027"
+                },
+                e5: {
+                    title: "Data Scientist Intern - Deep Learning & Generative AI - Airbus Defence and Space (R&D Innovation, Toulouse)",
+                    dateTag: "Upcoming • April 2027 (6 months)",
+                    tags: ["Generative AI", "Semantic Segmentation", "Satellite Imagery (OneAtlas)"],
+                    objText: "<b>Mission & Scope:</b> End-of-studies internship <b>starting in April 2027</b> within the R&D Innovation department of Airbus Defence and Space. The internship focuses on developing <b>Deep Learning and Generative AI</b> algorithms applied to satellite imagery processing (<b>OneAtlas</b> database) for <b>automated land cover mapping</b>.",
+                    techSub: "Planned Missions",
+                    c1: "<b>Dataset Creation & Qualification</b>Contributing to the creation and qualification of training datasets from satellite imagery.",
+                    c2: "<b>Model Training & Optimization</b>Training and optimizing segmentation and Computer Vision models in PyTorch.",
+                    c3: "<b>Performance Evaluation & Validation</b>Implementing rigorous evaluation methodologies: metrics, confusion matrices, and edge-case analysis.",
+                    c4: "<b>Collaboration in a Pre-Production Setting</b>Working with technical teams and photo-interpreters to refine models in a pre-production setting.",
+                    analysis: "<b>Continuity with my background:</b><br>This internship directly extends my semantic segmentation project on satellite imagery (DeepGlobe, U-Net / ResNet34), moving from an academic setting to an industrial R&D environment."
                 },
                 e1: {
                     title: "Data Scientist & Agentic AI Intern - AVISIA (Data & AI Consulting Firm, Paris)",
@@ -1516,6 +1602,8 @@
             document.getElementById('kpi2-val').innerText = t.kpi.k2_val;
             document.getElementById('kpi2-lbl').innerText = t.kpi.k2_lbl;
             document.getElementById('kpi3-lbl').innerText = t.kpi.k3_lbl;
+            document.getElementById('kpi4-val').innerText = t.kpi.k4_val;
+            document.getElementById('kpi4-lbl').innerText = t.kpi.k4_lbl;
             document.getElementById('about-title').innerText = t.aboutTitle;
             document.getElementById('about-text').innerHTML = t.aboutText;
 
@@ -1642,6 +1730,22 @@
             document.getElementById('side-e3-sub').innerText = t.sideExpTitles.e3_sub;
             document.getElementById('side-e4-title').innerText = t.sideExpTitles.e4;
             document.getElementById('side-e4-sub').innerText = t.sideExpTitles.e4_sub;
+            document.getElementById('side-e5-title').innerText = t.sideExpTitles.e5;
+            document.getElementById('side-e5-sub').innerText = t.sideExpTitles.e5_sub;
+
+            // E5 (Airbus)
+            document.getElementById('e5-main-title').innerText = t.e5.title;
+            document.getElementById('e5-date-tag').innerText = t.e5.dateTag;
+            document.getElementById('e5-tag-genai').innerText = t.e5.tags[0];
+            document.getElementById('e5-tag-seg').innerText = t.e5.tags[1];
+            document.getElementById('e5-tag-sat').innerText = t.e5.tags[2];
+            document.getElementById('e5-obj-text').innerHTML = t.e5.objText;
+            document.getElementById('e5-tech-subtitle').innerText = t.e5.techSub;
+            document.getElementById('e5-card1').innerHTML = t.e5.c1;
+            document.getElementById('e5-card2').innerHTML = t.e5.c2;
+            document.getElementById('e5-card3').innerHTML = t.e5.c3;
+            document.getElementById('e5-card4').innerHTML = t.e5.c4;
+            document.getElementById('e5-analysis-block').innerHTML = t.e5.analysis;
 
             // E1
             document.getElementById('e1-main-title').innerText = t.e1.title;
